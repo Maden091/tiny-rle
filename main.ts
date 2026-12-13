@@ -1,0 +1,1 @@
+import{globSync as g,readFileSync as r,writeFileSync as w}from'fs';for(let p of g('/input/*'))w(p.replace(/in/g,'out'),(r(p)+'').replace(/^\d+\n|(\w)\1*/g,(m,c)=>c?m.length+c:''))
